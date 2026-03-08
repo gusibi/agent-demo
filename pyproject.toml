@@ -1,0 +1,13 @@
+[project]
+name = "simple-agent"
+version = "0.1.0"
+description = "A simple AI coding assistant using OpenAI API"
+requires-python = ">=3.9"
+dependencies = [
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
